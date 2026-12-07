@@ -1,13 +1,4 @@
 <div style="text-align: left;">
-  <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🙋‍♂️ About </h2>
-  <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33; line-height: 1.6;">
-    Hello, I'm Dongseok Kim. I double-majored in Applied Statistics and Computer Engineering during my undergraduate studies, and later earned a master's degree in Computer Engineering. My research interests include Explainable AI, Uncertainty Quantification, ML Fairness, AI Governance, and AI Ethics.
-    <br><br>
-My goal is to contribute to AI that enhances and optimizes process efficiency in advanced manufacturing industries, as well as AI for high-stakes decision-making domains such as healthcare and finance. I am actively engaged in these areas, having authored numerous papers, filed patents, and served as a reviewer for various journals and conferences.
-  </div>
-</div>
-
-<div style="text-align: left;">
   <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> ✉️ Contact </h2>
 
   <a href="mailto:jkds5920@gmail.com">
